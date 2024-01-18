@@ -4,7 +4,7 @@ BAE 305 laboratory 1
 # Lab 1. Knowing your instruments
 Anastasia Myers, Rebecca Ann Stacy, Lauren Shackleford
 
-01/10/2023
+01/18/2023
 
 # Summary
 In this lab we used a Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.) and a Direct Current Power Supply (DCPS) to generate and measure several types of electronic signals. The purpose of this was to familiarize students with the equipment we will use in future labs, and to demonstrate how their measurements differ from each other and from calculated values. The lab also introduced students to GitHub. 
@@ -54,6 +54,13 @@ In this lab we used a Digital Multimeter (DMM), an oscilloscope (O-scope), a Fun
 |3|22Ω|21.9Ω|yes|
 |4|3300000Ω|3378000Ω|yes|
 
+**Part 2*
+|Capacitor|Expected Capacitance(µF)|Actual Capacitance(µF)|Tolerance|Within Tolerance?|
+|:---:|:---:|:---:|:---:|
+|1(black polarized)|100|97.4|+/- 2%|no|
+|2(blue polarized)|100|106.4|+/- 2%|no|
+|3(blue non-polarized) |0.01|0.0103|+/- 10%|yes|
+|4(yellow non-polarized)|0.001|0.00129|+/- 10%|no|
 # Discussion
 **Discussion Question 1** - Did the power source and measured voltage agree?
 
