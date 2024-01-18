@@ -54,13 +54,17 @@ In this lab we used a Digital Multimeter (DMM), an oscilloscope (O-scope), a Fun
 |3|22Ω|21.9Ω|yes|
 |4|3300000Ω|3378000Ω|yes|
 
-**Part 2*
+**Part 2**
 |Capacitor|Expected Capacitance(µF)|Actual Capacitance(µF)|Tolerance|Within Tolerance?|
-|:---:|:---:|:---:|:---:|
-|1(black polarized)|100|97.4|+/- 2%|no|
-|2(blue polarized)|100|106.4|+/- 2%|no|
-|3(blue non-polarized) |0.01|0.0103|+/- 10%|yes|
-|4(yellow non-polarized)|0.001|0.00129|+/- 10%|no|
+|:---:|:---:|:---:|:---:|:---:|
+|1 (black polarized)|100|97.4|± 2%|no|
+|2 (blue polarized)|100|106.4|±2%|no|
+|3 (blue non-polarized) |0.01|0.0103|±10%|yes|
+|4 (yellow non-polarized)|0.001|0.00129|±10%|no|
+
+**Part 3**
+
+
 # Discussion
 **Discussion Question 1** - Did the power source and measured voltage agree?
 
