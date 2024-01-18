@@ -46,7 +46,7 @@ In this lab we used a Digital Multimeter (DMM), an oscilloscope (O-scope), a Fun
 7. Compare results from each measurement method
 
 # Test Results
-**Part 1**
+**Part 1 - Resistors**
 |Resistor|Expected Resistance|Actual Resistance|Within Tolerance?|
 |:---:|:---:|:---:|:---:|
 |1|20000Ω|1977Ω|yes|
@@ -54,7 +54,7 @@ In this lab we used a Digital Multimeter (DMM), an oscilloscope (O-scope), a Fun
 |3|22Ω|21.9Ω|yes|
 |4|3300000Ω|3378000Ω|yes|
 
-**Part 2**
+**Part 2 - Capacitors**
 |Capacitor|Expected Capacitance(µF)|Actual Capacitance(µF)|Tolerance|Within Tolerance?|
 |:---:|:---:|:---:|:---:|:---:|
 |1 (black polarized)|100|97.4|± 2%|no|
@@ -62,8 +62,30 @@ In this lab we used a Digital Multimeter (DMM), an oscilloscope (O-scope), a Fun
 |3 (blue non-polarized) |0.01|0.0103|±10%|yes|
 |4 (yellow non-polarized)|0.001|0.00129|±10%|no|
 
-**Part 3**
+**Part 3 - DC Power Supply**
 
+Main Output
+|Provided Voltage (V)|Measured Voltage (V)|
+|:---:|:---:|
+|1.5|1.5|
+|7.0|7.0|
+|12.0|12.0|
+
+Auxiliary Outputs
+|Provided Voltage (V)|Measured Voltage (V)|
+|:---:|:---:|
+|3.3|3.416|
+|5.0|5.197|
+|12.0|11.94|
+
+**Part 4 - Function Generator**
+
+|Method of Measurement|Amplitude (V)|Frequency (Hz)|
+|:---:|:---:|:---:|
+|Counting Squares|10|2000|
+|O-scope Cursors|10|2000|
+|O-scope Measurement Features|10.5|2001|
+|DMM|7.09|2006|
 
 # Discussion
 **Discussion Question 1** - Did the power source and measured voltage agree?
@@ -77,4 +99,4 @@ The DMM measurement differs from the other methods, as the DMM measures true RMS
 Reducing the amplitude of the function generator causes the measured voltage to be reduced. Decreasing the number of hertz that the function generator is outputting causes the period of the output wave to increase. The O-scope and DMM respond. Each of the devices has its limit that will eventually be reached.
 
 # Conclusion
-In this lab I became more comfortable with the O-scope, the function generator, and the DMM. The lab also taught me why measurements from different instruments differ from one another as well as from calculated values. I am also now comfortable with GitHub for future labs and classes. 
+In this lab I became more comfortable with the O-scope, the function generator, and the DMM. The lab also taught me why measurements from different instruments differ from one another as well as from calculated values. This lab showed that the Fluke DMM is accurate in measuring resistance and capacitance, and that polarity of capacitors does not affect their measured capacitance.   I am also now comfortable with GitHub for future labs and classes. 
